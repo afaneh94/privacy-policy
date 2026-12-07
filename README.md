@@ -6,4 +6,4 @@ All functionality runs locally on the user's device. No data is transmitted to e
 
 The extension does not access browsing history, personal information, or any user activity.
 
-If you have any questions, please contact: a.afanah@sadq.sa
+If you have any questions, please contact: huss66n@gmail.com
